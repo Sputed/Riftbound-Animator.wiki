@@ -1,0 +1,2 @@
+<img width="383" height="378" alt="Riftbound Animator Logo" src="https://github.com/user-attachments/assets/c9272996-be90-4d32-8259-25690849e734" />
+You May Have Saw The Logo In The Home Page Its Modeled By @coolmantytuif On ROBLOX And The Story Is I Learned About Rifts And Making The Logo Like It
